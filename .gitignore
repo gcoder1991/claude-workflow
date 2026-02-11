@@ -1,0 +1,46 @@
+# Runtime artifacts
+*.log
+error.log
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal config (not distributed)
+settings.json
+settings.local.json
+CLAUDE.md
+session-aliases.json
+task-tracker.json
+history.jsonl
+config.json
+package-manager.json
+stats-cache.json
+
+# Runtime directories
+sessions/
+projects/
+metrics/
+debug/
+todos/
+cache/
+telemetry/
+statsig/
+plans/
+plugins/
+skills/
+contexts/
+examples/
+ide/
+shell-snapshots/
+session-env/
+paste-cache/
+file-history/
+output-styles/
+backup/
+homunculus/
+ccline/
+# scripts/ at ~/.claude level (not hooks/scripts/)
+/scripts/
+tasks/
